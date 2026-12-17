@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Muhammad Shuja Khan | Portfolio</title>
+<meta name="claude:search" content="Portfolio of Muhammad Shuja Khan, a computer science student focused on cybersecurity and SOC analysis. Dark terminal-style design in navy, cyan and blue. Covers education, skills, certifications, achievements and contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#070e15;--panel:#0e1822;--line:#1b2d3d;--text:#e6eef5;--muted:#8da2b5;--pri:#22d3ee;--sec:#4f8cff;--hot:#ff5d73;--ice:#9be7ff;
+--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;--sans:'DM Sans',system-ui,-apple-system,Segoe UI,sans-serif;
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--sans);
+background-image:radial-gradient(circle at 85% 0%,#0b3a5a55,transparent 45%),radial-gradient(circle at 0% 40%,#22d3ee12,transparent 40%)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--pri);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#070e15e6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#070e15e6;z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px;font-family:var(--mono);font-size:14px}
+.logo{font-weight:800;color:var(--pri)}
+.logo i{font-style:normal;color:var(--sec);animation:blink 1.1s steps(1) infinite}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--muted)}nav ul a:hover{color:var(--pri)}
+.btn{display:inline-block;font-family:var(--mono);font-size:14px;font-weight:600;padding:11px 20px;border-radius:6px;border:1px solid var(--pri);cursor:pointer;transition:transform .15s,background .15s}
+.btn.fill{background:var(--pri);color:#001418}.btn.fill:hover{transform:translateY(-2px)}
+.btn.ghost{color:var(--pri);background:transparent}.btn.ghost:hover{background:#22d3ee20}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);font-family:var(--mono);padding:8px 12px;border-radius:6px}
+@keyframes blink{50%{opacity:0}}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:84px 0 72px}
+.prompt{font-family:var(--mono);color:var(--sec);font-size:15px;margin:0 0 14px}
+h1{font-family:var(--mono);font-weight:800;font-size:clamp(38px,6vw,64px);line-height:1.05;margin:0 0 14px;letter-spacing:-.03em}
+h1 span{background:linear-gradient(90deg,var(--pri),var(--sec));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-family:var(--mono);color:var(--ice);font-size:15px;margin:0 0 20px}
+.lead{color:var(--muted);max-width:46ch;margin:0 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.status{margin-top:28px;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.status b{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pri);margin-right:8px;box-shadow:0 0 10px var(--pri)}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 30px 70px #0008,0 0 0 1px #4f8cff14;overflow:hidden}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--muted)}
+.bar i{width:11px;height:11px;border-radius:50%;background:var(--hot)}.bar i:nth-child(2){background:var(--pri)}.bar i:nth-child(3){background:var(--sec)}
+.bar span{margin-left:auto}
+pre{margin:0;padding:20px;font:13.5px/1.75 var(--mono);overflow-x:auto;min-height:300px;color:var(--text)}
+.k{color:var(--sec)}.s{color:var(--pri)}.c{color:#5b7185}.f{color:var(--ice)}.p{color:var(--hot)}
+.caret{display:inline-block;width:8px;height:15px;background:var(--pri);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--mono);font-size:clamp(24px,3.4vw,32px);margin:0 0 8px;letter-spacing:-.02em}
+h2::before{content:"~/";color:var(--sec);margin-right:6px}
+.sub{color:var(--muted);margin:0 0 36px;max-width:56ch}
+.about{max-width:68ch}
+.photo{aspect-ratio:1;border:1px dashed var(--sec);border-radius:12px;display:grid;place-items:center;text-align:center;font-family:var(--mono);font-size:13px;color:var(--muted);background:repeating-linear-gradient(45deg,#4f8cff0d 0 10px,transparent 10px 20px);padding:16px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.stat{border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--panel)}
+.stat b{display:block;font:800 26px var(--mono);color:var(--pri)}.stat span{font-size:14px;color:var(--muted)}
+.grid{display:grid;gap:18px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;transition:border-color .2s}
+.card:hover{border-color:var(--sec)}
+.card h3{font:600 17px var(--mono);margin:0 0 6px}.card p{margin:0;color:var(--muted);font-size:15px}
+.card h3 em{font-style:normal;color:var(--pri)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags li{list-style:none;font:12px var(--mono);padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--ice)}
+ul.tags{padding:0;margin:16px 0 0}
+.proj .thumb{height:140px;border-radius:8px;margin-bottom:18px;border:1px solid var(--line);display:grid;place-items:center;font:600 13px var(--mono);color:var(--bg)}
+.t1{background:linear-gradient(135deg,var(--pri),var(--sec))}.t2{background:linear-gradient(135deg,var(--sec),var(--ice))}.t3{background:linear-gradient(135deg,var(--hot),var(--sec))}
+.proj a.more{display:inline-block;margin-top:16px;font:600 13px var(--mono);color:var(--pri)}
+.tl{position:relative;margin:0;padding:0 0 0 26px;list-style:none;border-left:2px solid var(--line)}
+.tl li{position:relative;padding-bottom:30px}
+.tl li::before{content:"";position:absolute;left:-33px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--pri)}
+.tl time{font:13px var(--mono);color:var(--sec)}.tl h3{margin:2px 0 4px;font:600 18px var(--mono)}.tl p{margin:0;color:var(--muted)}
+.cert{display:flex;gap:14px;align-items:flex-start}
+.cert .ic{flex:none;width:38px;height:38px;border-radius:8px;display:grid;place-items:center;background:#22d3ee1f;color:var(--pri);font:800 16px var(--mono)}
+.cert small{font:12px var(--mono);color:var(--sec)}
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:40px}
+.links{list-style:none;padding:0;margin:0;display:grid;gap:14px;font-family:var(--mono);font-size:14px}
+.links span{color:var(--sec);display:inline-block;min-width:84px}
+.links a:hover{color:var(--pri)}
+form{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}
+label{font:13px var(--mono);color:var(--muted);display:grid;gap:6px}
+input,textarea{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:11px 12px;font:15px var(--sans);width:100%}
+input:focus,textarea:focus{outline:none;border-color:var(--pri)}
+footer{border-top:1px solid var(--line);padding:26px 0;font:13px var(--mono);color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){
+.hero,.about,.contact{grid-template-columns:1fr}.g3{grid-template-columns:1fr 1fr}.hero{padding-top:48px}.photo{max-width:200px}
+.menu{display:block}nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 24px}
+nav ul.open{display:flex}nav ul a{display:block;padding:12px 0}}
+@media(max-width:560px){.g3,.g2,.stats{grid-template-columns:1fr}.wrap{padding:0 18px}section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">MSK<i>_</i></a>
+<ul id="links"><li><a href="#about">about</a></li><li><a href="#skills">skills</a></li><li><a href="#projects">projects</a></li><li><a href="#education">education</a></li><li><a href="#certs">credentials</a></li><li><a href="#contact">contact</a></li></ul>
+<button class="menu" aria-expanded="false" aria-controls="links" id="menu">menu</button>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<p class="prompt">$ whoami</p>
+<h1>Muhammad <span>Shuja Khan</span></h1>
+<p class="role">CS Student | Aspiring SOC Analyst</p>
+<p class="lead">I'm a computer science student focused on cybersecurity, SOC analysis and blue teaming. I'm building my skills in Linux, networking and scripting through hands-on labs and certifications.</p>
+<div class="cta"><a class="btn fill" href="#certs">View credentials</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+<p class="status"><b></b>Open to internships and learning opportunities</p>
+</div>
+<div class="term" aria-label="Terminal showing a short profile">
+<div class="bar"><i></i><i></i><i></i><span>profile.js</span></div>
+<pre id="code" aria-live="off"></pre>
+</div>
+</div>
+
+<section id="about"><div class="wrap">
+<h2>about</h2><p class="sub">Who I am and where I'm heading.</p>
+<div class="about">
+<div>
+<p>I'm focused on the cybersecurity field, with a particular interest in SOC analysis and blue teaming. I'm building my foundation in Linux, networking and scripting through my degree, certifications and hands-on labs.</p>
+</div></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>skills</h2><p class="sub">Technical and soft skills I'm building.</p>
+<div class="grid g3">
+<div class="card"><h3>Security <em>/</em></h3><p>My main career direction.</p><ul class="tags"><li>Cybersecurity</li><li>SOC analysis</li><li>Blue teaming</li></ul></div>
+<div class="card"><h3>Linux &amp; scripting <em>/</em></h3><p>Command line and automation.</p><ul class="tags"><li>Linux</li><li>Bash</li></ul></div>
+<div class="card"><h3>Networking <em>/</em></h3><p>Network fundamentals and troubleshooting.</p><ul class="tags"><li>Cisco networking</li><li>Network technician</li></ul></div>
+<div class="card"><h3>Databases <em>/</em></h3><p>How modern databases store and serve data.</p><ul class="tags"><li>Database fundamentals</li></ul></div>
+<div class="card"><h3>Soft skills <em>/</em></h3><p>How I work with others.</p><ul class="tags"><li>Communication</li><li>Teamwork</li><li>Problem solving</li></ul></div>
+<div class="card"><h3>Learning next <em>/</em></h3><p>Where I'm heading.</p><ul class="tags"><li>Log analysis</li><li>SIEM tools</li><li>Incident response</li></ul></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<h2>projects</h2><p class="sub">Hands-on work, coming soon.</p>
+<div class="card"><h3>Projects in progress</h3><p>I'm currently building practical experience through Hack The Box Academy modules and Cisco training. Home labs and security projects will be added here as I complete them.</p></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>education</h2><p class="sub">My academic path so far.</p>
+<ul class="tl">
+<li><time>2024 – 2028</time><h3>Bachelor's in Computer Science</h3><p>Muhammad Ali Jinnah University | In progress</p></li>
+<li><time>2022 – 2024</time><h3>A Levels in Computer Science</h3><p>Cedar College</p></li>
+<li><time>2011 – 2022</time><h3>O Levels in Biology</h3><p>Habib Public School</p></li>
+</ul>
+</div></section>
+
+<section id="certs"><div class="wrap">
+<h2>credentials</h2><p class="sub">Certifications and achievements.</p>
+<div class="grid g2">
+<div class="card cert"><div class="ic">C</div><div><small>Certification | saylor.org</small><h3>Introduction to Modern Databases</h3><p>Certificate ID: 2838820663SK</p></div></div>
+<div class="card cert"><div class="ic">C</div><div><small>Certification | Cisco</small><h3>Network Technician Career Path</h3><p><a href="https://www.credly.com/badges/f10d2d79-045d-4184-9b56-70e6214ed3f3/public_url" target="_blank" rel="noopener" style="color:var(--pri)">View credential</a></p></div></div>
+<div class="card cert"><div class="ic">C</div><div><small>Certification | Cisco</small><h3>Linux Essentials</h3><p><a href="https://www.credly.com/badges/32ead37c-cdbf-4c95-bdac-ef32a9345dd1/public_url" target="_blank" rel="noopener" style="color:var(--pri)">View credential</a></p></div></div>
+<div class="card cert"><div class="ic">A</div><div><small>Achievement | Hack The Box Academy</small><h3>Linux Fundamentals</h3><p><a href="https://academy.hackthebox.com/achievement/2747502/18" target="_blank" rel="noopener" style="color:var(--pri)">View achievement</a></p></div></div>
+<div class="card cert"><div class="ic">A</div><div><small>Achievement | Hack The Box Academy</small><h3>Bash Scripting</h3><p><a href="https://academy.hackthebox.com/achievement/2747502/21" target="_blank" rel="noopener" style="color:var(--pri)">View achievement</a></p></div></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<h2>contact</h2><p class="sub">Open to internships, learning opportunities and conversations about security.</p>
+<div class="contact">
+<ul class="links">
+<li><span>email</span><a href="mailto:khanshuja927@gmail.com">khanshuja927@gmail.com</a></li>
+<li><span>linkedin</span><a href="https://www.linkedin.com/in/muhammad-shuja-khan-7494a0315" target="_blank" rel="noopener">muhammad-shuja-khan</a></li>
+<li><span>github</span><a href="https://github.com/muhammadshujakhan" target="_blank" rel="noopener">muhammadshujakhan</a></li>
+</ul>
+<form id="form">
+<label>Name<input id="n" required autocomplete="name"></label>
+<label>Email<input id="e" type="email" required autocomplete="email"></label>
+<label>Message<textarea id="m" rows="4" required></textarea></label>
+<button class="btn fill" type="submit">Send message</button>
+</form>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Muhammad Shuja Khan</span><span>CS student | Cybersecurity</span></div></footer>
+
+<script>
+var lines=[
+'<span class="k">const</span> <span class="f">me</span> = {',
+'  name: <span class="s">\'Muhammad Shuja Khan\'</span>,',
+'  role: <span class="s">\'CS Student\'</span>,',
+'  focus: [<span class="s">\'Cybersecurity\'</span>,',
+'          <span class="s">\'SOC Analysis\'</span>,',
+'          <span class="s">\'Blue Teaming\'</span>],',
+'  grad: <span class="p">2028</span>,',
+'  openToWork: <span class="p">true</span>',
+'};','',
+'<span class="c">// Detect. Investigate. Respond.</span>'];
+var el=document.getElementById('code');
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function render(n){el.innerHTML=lines.slice(0,n).join('\n')+(n<lines.length?'\n':'')+'<span class="caret"></span>'}
+if(reduce){render(lines.length)}else{var i=0;render(0);var t=setInterval(function(){i++;render(i);if(i>=lines.length)clearInterval(t)},320)}
+var menu=document.getElementById('menu'),ul=document.getElementById('links');
+menu.onclick=function(){var o=ul.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
+ul.onclick=function(){ul.classList.remove('open');menu.setAttribute('aria-expanded',false)};
+document.getElementById('form').onsubmit=function(ev){ev.preventDefault();
+var s=encodeURIComponent('Portfolio message from '+document.getElementById('n').value);
+var b=encodeURIComponent(document.getElementById('m').value+'\n\nReply to: '+document.getElementById('e').value);
+location.href='mailto:khanshuja927@gmail.com?subject='+s+'&body='+b};
+</script>
+</body>
+</html>
+
